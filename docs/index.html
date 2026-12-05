@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/Gestion-de-voyage/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Travel Booking Platform</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+    
+</head>
+<body>
+<div class="alert alert-warning text-center mb-0 rounded-0" role="alert" style="font-weight:600; letter-spacing:.01em;">
+<i class="fas fa-triangle-exclamation me-2"></i>Démo statique figée — formulaires désactivés (connexion, réservation). Données de démonstration (voir populate_db.py). L'application réelle est un site Django complet.
+</div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <i class="fas fa-plane-departure me-2"></i>
+                Travel Booking
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="travels/">Find Travels</a>
+                    </li>
+                    
+                    
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="login/">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="register/">Register</a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Messages -->
+    
+
+    <!-- Main content -->
+    <main class="container py-4">
+        
+<!-- Hero Section with Background Image -->
+<section class="hero-section position-relative overflow-hidden">
+    <div class="hero-background" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container position-relative z-index-1 py-5">
+        <div class="row min-vh-80 align-items-center py-5">
+            <div class="col-lg-8 text-white">
+                <h1 class="display-3 fw-bold mb-4">Explore the World with Us</h1>
+                <p class="lead mb-5">Discover unforgettable experiences, hand-picked accommodations, and seamless travel planning all in one place.</p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="travels/" class="btn btn-primary btn-lg px-4 py-3">
+                        <i class="fas fa-search me-2"></i> Browse All Travels
+                    </a>
+                    
+                    <a href="register/" class="btn btn-outline-light btn-lg px-4 py-3">
+                        <i class="fas fa-user-plus me-2"></i> Join for Free
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Travels from Database -->
+<section class="featured-travels py-5 bg-light">
+    <div class="container">
+        <div class="section-header d-flex justify-content-between align-items-center mb-5">
+            <h2 class="mb-0">Our Current Travel Offers</h2>
+            <a href="travels/" class="btn btn-outline-primary">View All Travels</a>
+        </div>
+        
+        <div class="row g-4">
+            
+            <div class="col-12 text-center py-4">
+                <p class="lead">No current travel offers available. Check back soon!</p>
+                <a href="travels/" class="btn btn-primary">Explore Past Travels</a>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>Why Travel With Us</h2>
+            <p class="lead text-muted">We make your travel dreams come true</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="feature-item text-center p-4">
+                    <div class="feature-icon mx-auto mb-4 bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                        <i class="fas fa-shield-alt fa-2x"></i>
+                    </div>
+                    <h3 class="h5 mb-3">Secure Booking</h3>
+                    <p class="text-muted mb-0">Your information is protected with bank-level security.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="feature-item text-center p-4">
+                    <div class="feature-icon mx-auto mb-4 bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                        <i class="fas fa-tag fa-2x"></i>
+                    </div>
+                    <h3 class="h5 mb-3">Best Price Guarantee</h3>
+                    <p class="text-muted mb-0">Found a better price? We'll match it and give you credit.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="feature-item text-center p-4">
+                    <div class="feature-icon mx-auto mb-4 bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                        <i class="fas fa-headset fa-2x"></i>
+                    </div>
+                    <h3 class="h5 mb-3">24/7 Support</h3>
+                    <p class="text-muted mb-0">Our travel experts are available anytime to assist you.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="feature-item text-center p-4">
+                    <div class="feature-icon mx-auto mb-4 bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                        <i class="fas fa-map-marked-alt fa-2x"></i>
+                    </div>
+                    <h3 class="h5 mb-3">Local Experts</h3>
+                    <p class="text-muted mb-0">Get insider tips from our network of local guides.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>What Our Travelers Say</h2>
+            <p class="lead text-muted">Don't just take our word for it</p>
+        </div>
+        
+        <div class="row g-4">
+            
+            <div class="col-12 text-center py-4">
+                <p>No testimonials available yet.</p>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta-section py-5 bg-dark text-white position-relative overflow-hidden">
+    <div class="cta-pattern"></div>
+    <div class="container position-relative z-index-1">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mb-4 mb-lg-0">
+                <h2 class="mb-3">Ready for your next adventure?</h2>
+                <p class="lead mb-0">Sign up today and get exclusive access to special deals and early bird discounts.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+                
+                <a href="register/" class="btn btn-primary btn-lg px-4">Join Now - It's Free</a>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .hero-section {
+        position: relative;
+        background-size: cover;
+        background-position: center;
+    }
+    
+    .hero-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-size: cover;
+        background-position: center;
+    }
+    
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+    }
+    
+    .travel-card {
+        transition: transform 0.3s ease;
+    }
+    
+    .travel-card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .cta-section {
+        background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    }
+    
+    .cta-pattern {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        opacity: 0.1;
+        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+</style>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-plane-departure me-2"></i> Travel Booking Platform</h5>
+                    <p>Your perfect travel partner. Find and book your next adventure with us.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">Home</a></li>
+                        <li><a href="travels/">Find Travels</a></li>
+                        
+                        <li><a href="login/">Login</a></li>
+                        <li><a href="register/">Register</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <address>
+                        <i class="fas fa-map-marker-alt me-2"></i> 123 Travel Street<br>
+                        <i class="fas fa-phone me-2"></i> +1 (555) 123-4567<br>
+                        <i class="fas fa-envelope me-2"></i> info@travelbook.com
+                    </address>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Travel Booking Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="static/js/main.js"></script>
+    
+</body>
+</html>

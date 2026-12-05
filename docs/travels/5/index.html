@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="/Gestion-de-voyage/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{
+travel.name }} | Travel Booking Platform</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+    
+</head>
+<body>
+<div class="alert alert-warning text-center mb-0 rounded-0" role="alert" style="font-weight:600; letter-spacing:.01em;">
+<i class="fas fa-triangle-exclamation me-2"></i>Démo statique figée — formulaires désactivés (connexion, réservation). Données de démonstration (voir populate_db.py). L'application réelle est un site Django complet.
+</div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <i class="fas fa-plane-departure me-2"></i>
+                Travel Booking
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="travels/">Find Travels</a>
+                    </li>
+                    
+                    
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="login/">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="register/">Register</a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Messages -->
+    
+
+    <!-- Main content -->
+    <main class="container py-4">
+        
+<div class="row">
+  <div class="col-lg-8">
+    <div class="card shadow mb-4">
+      
+      <img
+        src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800"
+        class="card-img-top"
+        alt="Amazing Paris, France Trip"
+      />
+      
+
+      <div class="card-body">
+        <h1 class="card-title mb-3">Amazing Paris, France Trip</h1>
+        <h5 class="text-muted mb-4">
+          <i class="fas fa-map-marker-alt me-2"></i> Paris, France
+        </h5>
+
+        <div class="mb-4">
+          <h5 class="mb-3">Description</h5>
+          <p class="card-text">Discover Paris, France like never before! This package includes visits to famous landmarks, authentic local cuisine, and comfortable stays in central locations.</p>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-sm-6 col-md-3">
+            <div class="card bg-light h-100">
+              <div class="card-body text-center">
+                <div class="mb-2">
+                  <i class="fas fa-calendar-alt fa-2x text-primary"></i>
+                </div>
+                <h6 class="card-subtitle mb-1">Start Date</h6>
+                <p class="mb-0">March 28, 2027</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-3">
+            <div class="card bg-light h-100">
+              <div class="card-body text-center">
+                <div class="mb-2">
+                  <i class="fas fa-calendar-check fa-2x text-primary"></i>
+                </div>
+                <h6 class="card-subtitle mb-1">End Date</h6>
+                <p class="mb-0">April 2, 2027</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-3">
+            <div class="card bg-light h-100">
+              <div class="card-body text-center">
+                <div class="mb-2">
+                  <i class="fas fa-clock fa-2x text-primary"></i>
+                </div>
+                <h6 class="card-subtitle mb-1">Duration</h6>
+                <p class="mb-0">
+                  5 days
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-3">
+            <div class="card bg-light h-100">
+              <div class="card-body text-center">
+                <div class="mb-2">
+                  <i class="fas fa-users fa-2x text-primary"></i>
+                </div>
+                <h6 class="card-subtitle mb-1">Available Seats</h6>
+                <p class="mb-0">
+                  2 / 29
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <h5 class="mb-3">Details</h5>
+          <ul class="list-group list-group-flush">
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <span
+                ><i class="fas fa-map-marker-alt me-2"></i> Destination</span
+              >
+              <span>Paris, France</span>
+            </li>
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <span><i class="fas fa-calendar-day me-2"></i> Departure</span>
+              <span>March 28, 2027</span>
+            </li>
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <span><i class="fas fa-calendar-check me-2"></i> Return</span>
+              <span>April 2, 2027</span>
+            </li>
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <span><i class="fas fa-chair me-2"></i> Available Seats</span>
+              <span
+                >2 / 29</span
+              >
+            </li>
+            <li
+              class="list-group-item d-flex justify-content-between align-items-center"
+            >
+              <span
+                ><i class="fas fa-clock me-2"></i> Days Until Departure</span
+              >
+              <span>113 days</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-4">
+    <div class="card shadow mb-4">
+      <div class="card-header bg-white">
+        <h5 class="mb-0">Booking Information</h5>
+      </div>
+      <div class="card-body">
+        <div class="mb-4">
+          <h3 class="text-primary mb-0">
+            $2234.75
+            <small class="text-muted">per person</small>
+          </h3>
+        </div>
+
+        
+        <p class="mb-4">
+          <i class="fas fa-info-circle me-2"></i> This travel is available for
+          booking. There are <strong>2</strong> seats
+          available.
+        </p>
+
+        
+        <div class="alert alert-info mb-3" role="alert">
+          <i class="fas fa-user me-2"></i> Please log in to book this travel.
+        </div>
+        <div class="d-grid gap-2">
+          <a
+            href="login/?next=travels/5/"
+            class="btn btn-primary"
+          >
+            <i class="fas fa-sign-in-alt me-2"></i> Login to Book
+          </a>
+          <a href="register/" class="btn btn-outline-primary">
+            <i class="fas fa-user-plus me-2"></i> Register
+          </a>
+        </div>
+         
+      </div>
+    </div>
+
+    <div class="card shadow">
+      <div class="card-header bg-white">
+        <h5 class="mb-0">Travel Features</h5>
+      </div>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">
+            <i class="fas fa-check-circle text-success me-2"></i> Professional
+            guide
+          </li>
+          <li class="list-group-item">
+            <i class="fas fa-check-circle text-success me-2"></i> Transportation
+            included
+          </li>
+          <li class="list-group-item">
+            <i class="fas fa-check-circle text-success me-2"></i> Accommodation
+          </li>
+          <li class="list-group-item">
+            <i class="fas fa-check-circle text-success me-2"></i> Breakfast
+            included
+          </li>
+          <li class="list-group-item">
+            <i class="fas fa-check-circle text-success me-2"></i> Travel
+            insurance
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="my-4">
+  <a href="travels/" class="btn btn-outline-primary">
+    <i class="fas fa-arrow-left me-2"></i> Back to Travels
+  </a>
+</div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-plane-departure me-2"></i> Travel Booking Platform</h5>
+                    <p>Your perfect travel partner. Find and book your next adventure with us.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="">Home</a></li>
+                        <li><a href="travels/">Find Travels</a></li>
+                        
+                        <li><a href="login/">Login</a></li>
+                        <li><a href="register/">Register</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <address>
+                        <i class="fas fa-map-marker-alt me-2"></i> 123 Travel Street<br>
+                        <i class="fas fa-phone me-2"></i> +1 (555) 123-4567<br>
+                        <i class="fas fa-envelope me-2"></i> info@travelbook.com
+                    </address>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Travel Booking Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="static/js/main.js"></script>
+    
+</body>
+</html>
